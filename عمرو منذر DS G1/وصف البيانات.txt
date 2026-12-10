@@ -1,0 +1,70 @@
+Google Ads Sales Dataset for Data Analytics Campaigns (Raw & Uncleaned)
+📝 Dataset Overview
+This dataset contains raw, uncleaned advertising data from a simulated Google Ads campaign promoting data analytics courses and services. It closely mimics what real digital marketers and analysts would encounter when working with exported campaign data — including typos, formatting issues, missing values, and inconsistencies.
+
+It is ideal for practicing:
+
+Data cleaning
+
+Exploratory Data Analysis (EDA)
+
+Marketing analytics
+
+Campaign performance insights
+
+Dashboard creation using tools like Excel, Python, or Power BI
+
+📁 Columns in the Dataset
+Column Name -----
+-Description
+Ad_ID	--------Unique ID of the ad campaign
+Campaign_Name	------Name of the campaign (with typos and variations)
+Clicks	--Number of clicks received
+Impressions	--Number of ad impressions
+Cost	--Total cost of the ad (in ₹ or $ format with missing values)
+Leads	---Number of leads generated
+Conversions	----Number of actual conversions (signups, sales, etc.)
+Conversion Rate	---Calculated conversion rate (Conversions ÷ Clicks)
+Sale_Amount	---Revenue generated from the conversions
+Ad_Date------	Date of the ad activity (in inconsistent formats like YYYY/MM/DD, DD-MM-YY)
+Location	------------City where the ad was served (includes spelling/case variations)
+Device------------	Device type (Mobile, Desktop, Tablet with mixed casing)
+Keyword	----------Keyword that triggered the ad (with typos)
+
+⚠️ Data Quality Issues (Intentional)
+This dataset was intentionally left raw and uncleaned to reflect real-world messiness, such as:
+
+Inconsistent date formats
+
+Spelling errors (e.g., "analitics", "anaytics")
+
+Duplicate rows
+
+Mixed units and symbols in cost/revenue columns
+
+Missing values
+
+Irregular casing in categorical fields (e.g., "mobile", "Mobile", "MOBILE")
+
+🎯 Use Cases
+Data cleaning exercises in Python (Pandas), R, Excel
+
+Data preprocessing for machine learning
+
+Campaign performance analysis
+
+Conversion optimization tracking
+
+Building dashboards in Power BI, Tableau, or Looker
+
+💡 Sample Analysis Ideas
+Track campaign cost vs. return (ROI)
+
+Analyze click-through rates (CTR) by device or location
+
+Clean and standardize campaign names and keywords
+
+Investigate keyword performance vs. conversions
+
+🔖 Tags
+Digital Marketing · Google Ads · Marketing Analytics · Data Cleaning · Pandas Practice · Business Analytics · CRM Data
